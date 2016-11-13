@@ -7,7 +7,7 @@ Welcome to the lightbulb-framework wiki!
 * Basic Usage:
  * Filter Auditing
  * Differential Testing
- * Fingerprint Generation
+ * [Fingerprint Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Fingerprint-Generation)
  * Models Operations
 
 ***
