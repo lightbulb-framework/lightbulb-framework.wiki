@@ -1,6 +1,6 @@
 Welcome to the lightbulb-framework wiki!
 
-* Installation
+* [Installation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Installation)
 
 ***
 
