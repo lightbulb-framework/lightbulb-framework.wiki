@@ -1,4 +1,25 @@
-In order to use the application without complete package installation:
+## Prepare your system
+
+First you have to verify that your system supports flex, python dev, pip and build utilities:
+
+For apt (ubuntu, debian...):
+
+```bash
+sudo apt-get install flex
+sudo apt-get install python-pip
+sudo apt-get install python-dev
+sudo apt-get install build-essential
+```
+
+For yum (centos, redhat, fedora...):
+
+```bash
+sudo yum install python-pip
+sudo yum install python-devel
+sudo yum groupinstall 'Development Tools'
+```
+
+## In order to use the application without complete package installation:
 
 ```bash
 git clone https://github.com/lightbulb-framework/lightbulb-framework
