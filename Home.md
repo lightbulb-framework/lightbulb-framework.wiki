@@ -1,7 +1,7 @@
 Welcome to the lightbulb-framework wiki!
 
 * Installation
- 
+
 ***
 
 * Basic Usage:
