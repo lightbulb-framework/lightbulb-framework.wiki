@@ -39,7 +39,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "", 
             "REQUEST_TYPE": "GET",
-            "RULE": "lightbulb/data/regex/EXPOSE240",
+            "RULE": "{library}/regex/EXPOSE240",
             "URL": "http://83.212.105.5/expose/"
         }, 
         "name": "Expose 2.4.0"
@@ -50,7 +50,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/PHPIDS070",
+            "RULE": "{library}/regex/PHPIDS070",
             "URL": "http://83.212.105.5/PHPIDS07/"
         }, 
         "name": "PHPIDS 0.7.0"
@@ -61,7 +61,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/PHPIDS065",
+            "RULE": "{library}/regex/PHPIDS065",
             "URL": "http://83.212.105.5/PHPIDS065/"
         }, 
         "name": "PHPIDS 0.6.5"
@@ -72,7 +72,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/PHPIDS064",
+            "RULE": "{library}/regex/PHPIDS064",
             "URL": "http://83.212.105.5/PHPIDS064/"
         }, 
         "name": "PHPIDS 0.6.4"
@@ -83,7 +83,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/PHPIDS063",
+            "RULE": "{library}/regex/PHPIDS063",
             "URL": "http://83.212.105.5/PHPIDS063/"
         }, 
         "name": "PHPIDS 0.6.3"
@@ -94,7 +94,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/PHPIDS050",
+            "RULE": "{library}/regex/PHPIDS050",
             "URL": "http://83.212.105.5/PHPIDS05/"
         }, 
         "name": "PHPIDS 0.5.0"
@@ -105,7 +105,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/PHPIDS040",
+            "RULE": "{library}/regex/PHPIDS040",
             "URL": "http://83.212.105.5/PHPIDS04/"
         }, 
         "name": "PHPIDS 0.4.0"
@@ -116,7 +116,7 @@ At the end, the file will look like the following:
             "PARAM": "lala", 
             "BYPASS": "", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/MODSECCURRENT",
+            "RULE": "{library}/regex/MODSECCURRENT",
             "URL": "https://byteharbor.com/lab/MODSEC300/"
         }, 
         "name": "ModSecurity Latest"
@@ -127,7 +127,7 @@ At the end, the file will look like the following:
             "PARAM": "test",
             "BYPASS": "Popups", 
             "REQUEST_TYPE": "GET", 
-            "RULE": "lightbulb/data/regex/WEBCASTELLUM183",
+            "RULE": "{library}/regex/WEBCASTELLUM183",
             "URL": "http://byteharbor.com:8080/miniapp/"
         }, 
         "name": "WebCastellum 1.8.4"
