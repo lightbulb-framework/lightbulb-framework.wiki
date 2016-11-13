@@ -192,6 +192,8 @@ Then, we can initiate the algorithm:
 start
 ```
 
+[![Verify Tree](https://j.gifs.com/JZ7BKg.gif)](https://youtu.be/eN2Zcr6dwFQ)
+
 ***
 
 ## Identifying a WAF (black-box)
@@ -220,3 +222,5 @@ Finally, we start the algorithm:
 ```
 start
 ```
+
+[![Distinguish a WAF](https://j.gifs.com/g5Q0Dk.gif)](https://youtu.be/tYy7ZTv_Q-A)
