@@ -9,7 +9,7 @@ Welcome to the lightbulb-framework wiki!
     * Regex Based
     * Grammar Based
  * Differential Testing
-    * Browser and WAF (Evasion)
+    * [Browser and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-WAF)
     * Browser Filter and WAF (Evasion)
     * MySQL and WAF (Evasion)
     * [WAF and WAF (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-WAF-and-WAF)
