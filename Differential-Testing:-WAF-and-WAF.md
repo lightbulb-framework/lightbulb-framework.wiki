@@ -97,4 +97,4 @@ Then, we are ready to start the execution of the algorithm:
 start my_sfadiff_a my_sfadiff_b
 ```
 
-[![Differential Testing: WAF and WAF](https://j.gifs.com/76W5BB.gif)](https://www.youtube.com/watch?v=37qKnQs6GJo)
+[![Differential Testing: WAF and WAF](https://j.gifs.com/mwMo93.gif)](https://www.youtube.com/watch?v=37qKnQs6GJo)
