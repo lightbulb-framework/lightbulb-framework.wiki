@@ -164,6 +164,8 @@ Finally, we can initiate the algorithm:
 start
 ```
 
+[![Fingerprint Tree Generation](https://j.gifs.com/El6j1m.gif)](https://www.youtube.com/watch?v=W9ql0frowLU)
+
 ***
 
 ## Fingerprint Tree Verification
