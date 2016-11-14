@@ -6,8 +6,14 @@ Welcome to the lightbulb-framework wiki!
 
 * Basic Usage:
  * Filter Auditing
+    * Regex Based
+    * Grammar Based
  * Differential Testing
- * [Fingerprint Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Fingerprint-Generation)
+    * Browser and WAF (Evasion)
+    * MySQL and WAF (Evasion)
+    * WAF and WAF (Fingerprint)
+    * Browser and Browser (Fingerprint)
+ * [Fingerprint Tree Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Fingerprint-Tree-Generation)
  * Models Operations
 
 ***
