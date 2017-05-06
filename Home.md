@@ -15,6 +15,7 @@ Welcome to the lightbulb-framework wiki!
     * [WAF and WAF (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-WAF-and-WAF)
     * [Browser and Browser (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-Browser)
  * [Fingerprint Tree Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Fingerprint-Tree-Generation)
+ * [Identifying a WAF (Blackbox)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/DistinguishWAF)
  * Models Operations
 
 ***
