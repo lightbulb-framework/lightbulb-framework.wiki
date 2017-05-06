@@ -1,4 +1,4 @@
-#SFADiff
+# SFADiff
 
 SFADiff is a black-box differential testing algorithm based on Symbolic Finite Automata (SFA) learning
 
