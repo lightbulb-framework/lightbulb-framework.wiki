@@ -10,8 +10,8 @@ Welcome to the lightbulb-framework wiki!
     * Grammar Based
  * Differential Testing
     * [Browser and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-WAF)
-    * Browser Filter and WAF (Evasion)
-    * MySQL and WAF (Evasion)
+    * [Browser Filter and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser Filter-and-WAF)
+    * [MySQL and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-MySQL-and-WAF)
     * [WAF and WAF (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-WAF-and-WAF)
     * [Browser and Browser (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-Browser)
  * [Fingerprint Tree Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Fingerprint-Tree-Generation)
