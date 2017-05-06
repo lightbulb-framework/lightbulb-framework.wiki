@@ -23,7 +23,7 @@ Welcome to the lightbulb-framework wiki!
     * [Library commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryCommands)
     * [Core commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
     * [Utilities commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/UtilitiesCommands)
-    * [Module commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
+    * [Module commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ModulesCommands)
 ***
 
 * Programmable CLIFF API:
