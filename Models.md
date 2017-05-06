@@ -26,8 +26,8 @@ Avaliable Modules:
 First, enter in the module using the "use" command and list the available parameters using the "options" command
 
 ```
-(lightbulb) use models_op
-models_op models_op
+(lightbulb) use models_op as letsdiff
+models_op letsdiff
 Entering module models_op
 (lightbulb) options
 +-------------+--------+----------+-----------------------------------------------------------------+
@@ -42,4 +42,30 @@ Entering module models_op
 | RESULT      | None   | False    | Possible values: STRING, REGEX, or a file path to save model    |
 +-------------+--------+----------+-----------------------------------------------------------------+
 ```
+Now define the two input rulesets that you want to compare
 
+```
+define FILE_A {library}/regex/PHPIDS070/12.y
+```
+
+```
+define FILE_B {library}/regex/SOMEOTHERWAF/test.y
+```
+
+Then define the operation
+
+```
+define OPERATION DIFFERENCE
+```
+
+Finally define the output file
+
+```
+define RESULT /tmp/lala.y
+```
+
+And start the execution
+
+```
+start letsdiff
+```
