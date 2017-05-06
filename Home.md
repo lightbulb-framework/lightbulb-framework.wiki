@@ -36,7 +36,7 @@ Welcome to the lightbulb-framework wiki!
 ***
 
 * Modules Extension
- * Core Modules
- * App Modules
- * Handlers
- * Library
+  * Core Modules
+  * App Modules
+  * Handlers
+  * Library
