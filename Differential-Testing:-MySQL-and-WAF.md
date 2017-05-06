@@ -80,7 +80,7 @@ We use the keyword "back" to return to main menu.
 back
 ```
 
-## Initiate SFADiff algorithm instances, and provide the appropriate SEED files and the previously initiated HTTP and Browser Handlers
+## Initiate SFADiff algorithm instances, and provide the appropriate SEED files and the previously initiated HTTP and SQL Handlers
 
 The next step, is to initiate the SFADiff algorithm. We need to instances that will run in parallel and learn the model for the Browser and the WAF.
 
@@ -93,7 +93,7 @@ use SFADIFF as my_sfadiff_a
 The following step is to define the file which will contain the seed for the algorithm. This is good to be one approximation of a valid JavaScript payload in order to speed up the model generation. 
 
 ```
-define SEED_FILE {library}/regex/BROWSER/html_p_attribute.y
+define SEED_FILE {library}/regex/MYSQL/sql_unionselect1.y
 ```
 
 Then, we provide the previously created Browser Handler. This handler will be used every time the algorithm needs to perform a membership query to the Browser.
@@ -102,7 +102,7 @@ Then, we provide the previously created Browser Handler. This handler will be us
 define HANDLER my_query_handler_a
 ```
 
-Since we are only interested on finding a input that will be contained in the browser model and not in the WAF model, we set the "DFA1_MINUS_DFA2" variable to true. (In the case that we wanted just a fingerprint, this wouldn't be necessary).
+Since we are only interested on finding a input that will be contained in the SQL model and not in the WAF model, we set the "DFA1_MINUS_DFA2" variable to true. (In the case that we wanted just a fingerprint, this wouldn't be necessary).
 
 ```
 define DFA1_MINUS_DFA2 True
@@ -118,7 +118,7 @@ We do the same for the WAF and create another instance of the learning algorithm
 
 ```
 use SFADIFF as my_sfadiff_b
-define SEED_FILE {library}/regex/BROWSER/html_p_attribute.y
+define SEED_FILE {library}/regex/MYSQL/sql_unionselect1.y
 define HANDLER my_query_handler_b
 define DFA1_MINUS_DFA2 True
 back
