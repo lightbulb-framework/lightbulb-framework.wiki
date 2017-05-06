@@ -85,7 +85,7 @@ To verify that the parameter was set successfully, use again the word "options"
 | HANDLER         | None   | True     | Handler for membership query function             |
 +-----------------+--------+----------+---------------------------------------------------+
 ```
-To start the module, use the word "start" followed
+To start the module, use the word "start" followed by the module name
 
 ```
 (lightbulb) start mygofa
