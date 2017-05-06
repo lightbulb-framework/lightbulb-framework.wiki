@@ -7,7 +7,7 @@ Welcome to the lightbulb-framework wiki!
 * Basic Usage:
  * Filter Auditing
     * [Regex Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Regex)
-    * [Grammar Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Regex)
+    * [Grammar Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Grammar)
  * Differential Testing
     * [Browser and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-WAF)
     * [Browser Filter and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-Filter-and-WAF)
