@@ -19,7 +19,7 @@ Welcome to the lightbulb-framework wiki!
 
 ***
 
-* Interactive CLIFF API:
+* [Interactive CLIFF API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Cliff):
     * [Library commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryCommands)
     * [Core commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
     * [Utilities commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/UtilitiesCommands)
