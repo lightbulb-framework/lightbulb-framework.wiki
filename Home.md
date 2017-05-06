@@ -4,7 +4,7 @@ Welcome to the lightbulb-framework wiki!
 
 ***
 
-* Introduction
+* [Introduction](https://github.com/lightbulb-framework/lightbulb-framework/wiki/introduction)
  * Filter Auditing using GOFA
     * [Regex Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Regex)
     * [Grammar Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Grammar)
