@@ -17,7 +17,6 @@ For each known WAF, we create an "HTTPHandler" that contains:
 * **The parameter name** ("PARAM") that will be used in the HTTP GET/POST request in order to provide a payload for testing.
 * **The type of the HTTP requests** (POST/GET) that will be used ("REQUEST_TYPE")
 * **The URL of the WAF** ("URL")
-* T**he rule that will be used as a seed** for learning the waf model ("RULE"). This is good to be one existing rule of the known WAF in order to speed up the model generation. However, it can also be an estimated approximation of the rule.
 
 So for the first WAF we create an HTTPHandler and name this "my_query_handler_a". Using this name we can assign it in the SFADiff algorithm later.
 
