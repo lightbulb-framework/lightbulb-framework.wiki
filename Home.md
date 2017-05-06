@@ -19,6 +19,18 @@ Welcome to the lightbulb-framework wiki!
 
 ***
 
+* Interactive CLIFF API:
+    * [Library commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryCommands)
+***
+
+* Programmable CLIFF API:
+
+***
+
+* Programmable Custom API:
+
+***
+
 * Modules Extension
  * Core Modules
  * App Modules
