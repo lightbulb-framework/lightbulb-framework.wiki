@@ -19,11 +19,34 @@ Now about the format of the normal files, it depends on their type.
  * For regex, the file should comply with the FLEX type
  * For grammars, the format is as following:
  ```
+S: main 
+main: name
+name: A
  ```
  * For trees, the file is a binary tree in json format, as the following:
  ```
+{
+    "RESULT": {
+              "False": Name of the WAF or if the result is false, 
+              "True": Name of the WAF or if the result is true,
+             }, 
+    "STRING": "Payload to be tested"
+}
  ```
  * For configs, the file is a list of records in json format, as following:
  ```
+{
+    "Numeric Identifier of the record": {
+        "data": {
+            "BLOCK": "A string in the response indicating that the WAF identified the attack", 
+            "PARAM": "The HTTP parameter to use for the attack",
+            "BYPASS": "A string in the response indicating that the attack was successful", , 
+            "REQUEST_TYPE": "The HTTP method",
+            "RULE": "The library folder containing SEED files to be used for this WAF",
+            "URL": "The host in which the WAF is located"
+        }, 
+        "name": "The name of the WAF"
+    }, 
+}
  ```
 
