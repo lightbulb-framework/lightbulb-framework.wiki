@@ -19,6 +19,11 @@ Welcome to the lightbulb-framework wiki!
  * [Models Operations](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Models)
 
 ***
+Media and Presentations
+ * [BlackHat Europe 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/bheu2016)
+ * [SFADiff Presentation at ACM CSS 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/acmccs2016)
+ * [GOFA Presentation at IEEE Symposium on Security and Privacy 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ieeesp2016)
+***
 
 * [Interactive CLIFF API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Cliff):
     * [Library commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryCommands)
