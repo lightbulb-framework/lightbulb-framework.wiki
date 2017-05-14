@@ -59,4 +59,4 @@ class NAME_OF_THE_ALGORITHM_AND_THE_CLASS():
             ('Name', 'result'),
          ]
 
-
+'''
