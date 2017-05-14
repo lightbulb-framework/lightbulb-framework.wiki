@@ -22,9 +22,9 @@ Welcome to the lightbulb-framework wiki!
 
 * [Interactive CLIFF API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Cliff):
     * [Library commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryCommands)
-    * [Core commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
-    * [Utilities commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/UtilitiesCommands)
-    * [Module commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ModulesCommands)
+    * [Core commands (using the Core Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
+    * [Utilities commands (using the Handler Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/UtilitiesCommands)
+    * [Module commands (using the App Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ModulesCommands)
 ***
 
 * Programmable CLIFF API:
