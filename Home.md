@@ -33,7 +33,7 @@ Media and Presentations
 ***
 
 * Programmable CLIFF API:
-
+   * [Library Read Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryRead)
 ***
 
 * Programmable Custom API:
