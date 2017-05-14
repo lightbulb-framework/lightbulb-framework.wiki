@@ -36,7 +36,7 @@ Welcome to the lightbulb-framework wiki!
 ***
 
 * Modules Extension
-  * Core Modules
-  * App Modules
-  * Handlers
-  * Library
+  * [Core Modules](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ExtendingCoreModules)
+  * [Handler Modules](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ExtendingHandlerModules)
+  * [App Modules](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ExtendingAppModules)
+  * [Library](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ExtendingLibrary)
