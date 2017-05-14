@@ -32,7 +32,7 @@ Media and Presentations
     * [Module commands (using the App Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ModulesCommands)
 ***
 
-* [Programmable CLIFF API(https://github.com/lightbulb-framework/lightbulb-framework/wiki/CliffAPI)]:
+* [Programmable CLIFF API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CliffAPI):
    * [Library Read Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryRead)
    * [GOFA Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA_Api)
 ***
