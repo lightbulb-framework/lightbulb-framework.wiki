@@ -25,7 +25,7 @@ Media and Presentations
  * [SFA Learning and GOFA Algorithm Presentation at IEEE Symposium on Security and Privacy 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ieeesp2016)
 ***
 
-* [Interactive CLIFF API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Cliff):
+* [Interactive CLIFF CLI](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Cliff):
     * [Library commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryCommands)
     * [Core commands (using the Core Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
     * [Utilities commands (using the Handler Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/UtilitiesCommands)
@@ -34,6 +34,7 @@ Media and Presentations
 
 * Programmable CLIFF API:
    * [Library Read Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryRead)
+   * [GOFA Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA)
 ***
 
 * Programmable Custom API:
