@@ -6,7 +6,7 @@ In order to extend the core modules, you have to place a file with the request f
 
 ## Core Modules Format
 
-'''
+```
 META = {
     'author': 'Your name goes here',
     'name': 'NAME OF THE ALGORITHM AND THE CLASS AS DEFINED LATER',
@@ -54,9 +54,9 @@ class NAME_OF_THE_ALGORITHM_AND_THE_CLASS():
         """
 
    def stats(self):
-        """Prints execution statistics"""
+        """Prints exe'''cution statistics"""
         stats = [
             ('Name', 'result'),
          ]
+```
 
-'''
