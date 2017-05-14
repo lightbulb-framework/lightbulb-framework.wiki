@@ -34,7 +34,7 @@ Media and Presentations
 
 * Programmable CLIFF API:
    * [Library Read Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryRead)
-   * [GOFA Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA)
+   * [GOFA Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA_Api)
 ***
 
 * Programmable Custom API:
