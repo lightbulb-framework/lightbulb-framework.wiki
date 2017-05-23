@@ -22,3 +22,5 @@ stats = lightbulbapp.start_gofa_algorithm(
 
 print stats
 ```
+
+There is also the possibility to give an extra argument with a function which will be called with each output string as input.
