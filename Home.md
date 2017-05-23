@@ -1,10 +1,10 @@
 Welcome to the lightbulb-framework wiki!
 
 * [Installation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Installation)
-
+* [Introduction](https://github.com/lightbulb-framework/lightbulb-framework/wiki/introduction)
 ***
 
-* [Introduction](https://github.com/lightbulb-framework/lightbulb-framework/wiki/introduction)
+* Examples of Basic Functionalities
  * [Filter Auditing using GOFA](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA)
     * [Regex Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Regex)
     * [Grammar Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Grammar)
