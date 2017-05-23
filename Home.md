@@ -37,8 +37,10 @@ Media and Presentations
    * [GOFA Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA_Api)
 ***
 
-* Programmable Custom API:
-
+* [Programmable Custom API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CustomAPI):
+   * [GOFA Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CustomAPIGOFA):
+   * [GOFA Example using Native API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CustomAPIGOFANative):
+   * [SFADiff Example using Native API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CustomAPISFADiffNative):
 ***
 
 * Modules Extension
