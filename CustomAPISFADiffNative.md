@@ -29,3 +29,4 @@ stats = lightbulbapp.start_sfadiff_algorithm(
 
 print stats
 ```
+There is also the possibility to give an extra argument with a function which will be called with each output string as input.
