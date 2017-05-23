@@ -78,7 +78,7 @@ Finally, define the functions with a similar syntax as the LightBulb CLI:
         self.back.take_action(target)
 
         print 'start my_gofa'
-        target = parsed_args_start()
+        target = parsed_args()
         details = self.startsaved.take_action(target)
         print details
 ```
