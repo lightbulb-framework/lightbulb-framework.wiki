@@ -5,18 +5,18 @@ Welcome to the lightbulb-framework wiki!
 ***
 
 * Examples of Basic Functionalities
- * [Filter Auditing using GOFA](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA)
-    * [Regex Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Regex)
-    * [Grammar Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Grammar)
- * [Differential Testing using SFADiff](https://github.com/lightbulb-framework/lightbulb-framework/wiki/SFADiff)
-    * [Browser and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-WAF)
-    * [Browser Filter and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-Filter-and-WAF)
-    * [MySQL and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-MySQL-and-WAF)
+  * [Filter Auditing using GOFA](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA)
+     * [Regex Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Regex)
+     * [Grammar Based](https://github.com/lightbulb-framework/lightbulb-framework/wiki/GOFA:Grammar)
+  * [Differential Testing using SFADiff](https://github.com/lightbulb-framework/lightbulb-framework/wiki/SFADiff)
+     * [Browser and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-WAF)
+     * [Browser Filter and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-Filter-and-WAF)
+     * [MySQL and WAF (Evasion)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-MySQL-and-WAF)
     * [WAF and WAF (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-WAF-and-WAF)
-    * [Browser and Browser (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-Browser)
- * [Fingerprint Tree Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Fingerprint-Tree-Generation)
- * [Identifying a WAF (Blackbox)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/DistinguishWAF)
- * [Models Operations](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Models)
+     * [Browser and Browser (Fingerprint)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Differential-Testing:-Browser-and-Browser)
+  * [Fingerprint Tree Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Fingerprint-Tree-Generation)
+  * [Identifying a WAF (Blackbox)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/DistinguishWAF)
+  * [Models Operations](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Models)
 
 ***
 * Media and Presentations
