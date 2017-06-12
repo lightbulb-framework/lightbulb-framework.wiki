@@ -1,6 +1,7 @@
 Welcome to the lightbulb-framework wiki!
 
 * [Installation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Installation)
+* Burp Extension Installation
 * [Introduction](https://github.com/lightbulb-framework/lightbulb-framework/wiki/introduction)
 ***
 
@@ -30,6 +31,20 @@ Welcome to the lightbulb-framework wiki!
     * [Core commands (using the Core Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
     * [Utilities commands (using the Handler Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/UtilitiesCommands)
     * [Module commands (using the App Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ModulesCommands)
+***
+
+* Burp Extension
+    * Examples
+        * Learning Example
+        * Differential Learning Example
+        * Differential Learning with Browser Example
+        * Differential Learning with Browser Filter Example
+        * Differential Learning with MySQL Example
+        * Identifying a WAF (Blackbox)
+        * Fingerprint Tree Generation
+        * Browsers Differential Testing
+    * Enable Native Support
+    * Enable Verbose Membership Requests
 ***
 
 * [Programmable CLIFF API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CliffAPI):
