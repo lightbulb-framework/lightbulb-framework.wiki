@@ -20,7 +20,7 @@ Welcome to the lightbulb-framework wiki!
   * [Models Operations](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Models)
 
 ***
-* Media and Presentations
+* Presentations
    * [BlackHat Europe 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/bheu2016)
    * [SFADiff Presentation at ACM CSS 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/acmccs2016)
    * [SFA Learning and GOFA Algorithm Presentation at IEEE Symposium on Security and Privacy 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ieeesp2016)
