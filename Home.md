@@ -1,7 +1,7 @@
 Welcome to the lightbulb-framework wiki!
 
 * [Installation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Installation)
-* Burp Extension Installation
+* [Burp Extension Installation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpExtensionInstallation)
 * [Introduction](https://github.com/lightbulb-framework/lightbulb-framework/wiki/introduction)
 ***
 
