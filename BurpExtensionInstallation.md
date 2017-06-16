@@ -1,0 +1,11 @@
+First you have to setup a working environment with Burp Proxy and Jython
+
+1. Download the latest Jython from [here](http://www.jython.org/downloads.html)
+2. Find your local python packages installation folder
+3. Configure Burp Extender to use these values, as shown below
+
+<img src="https://lightbulb-framework.github.io/assets/images/burp_jython_python.png" width="300">
+
+4. Select the new LightBulb module and set the extension type to be "Python"
+
+<img src="https://lightbulb-framework.github.io/assets/images/burp_extension.png" width="600">
