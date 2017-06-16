@@ -1,4 +1,4 @@
-First you have to setup a working environment with Burp Proxy and Jython
+If you wish to use the new GUI, you can use the extension for the [Burp Suite](https://portswigger.net/burp/). First you have to setup a working environment with Burp Proxy and Jython
 
 1. Download the latest Jython from [here](http://www.jython.org/downloads.html)
 2. Find your local python packages installation folder
