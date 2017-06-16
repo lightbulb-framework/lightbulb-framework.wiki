@@ -43,8 +43,8 @@ Welcome to the lightbulb-framework wiki!
         * Identifying a WAF (Blackbox)
         * Fingerprint Tree Generation
         * Browsers Differential Testing
-    * Enable Native Support
-    * Enable Verbose Membership Requests
+    * [Enable Native Support](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpNative)
+    * [Enable Verbose Membership Requests](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpVerbose)
 ***
 
 * [Programmable CLIFF API](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CliffAPI):
