@@ -35,14 +35,14 @@ Welcome to the lightbulb-framework wiki!
 
 * Burp Extension
     * Examples
-        * Learning Example
-        * Differential Learning Example
-        * Differential Learning with Browser Example
-        * Differential Learning with Browser Filter Example
-        * Differential Learning with MySQL Example
-        * Identifying a WAF (Blackbox)
-        * Fingerprint Tree Generation
-        * Browsers Differential Testing
+        * [Learning Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpLearningExample)
+        * [Differential Learning Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpDiffLearningExample)
+        * [Differential Learning with Browser Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpDiffLearningBrowserExample)
+        * [Differential Learning with Browser Filter Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpLearningBrowserFilterExample)
+        * [Differential Learning with MySQL Example](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpLearningMySQLExample)
+        * [Identifying a WAF (Blackbox)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpWAF)
+        * [Fingerprint Tree Generation](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpTreeGen)
+        * [Browsers Differential Testing](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpBrowserDiff)
     * [Enable Native Support](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpNative)
     * [Enable Verbose Membership Requests](https://github.com/lightbulb-framework/lightbulb-framework/wiki/BurpVerbose)
 ***
