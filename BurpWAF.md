@@ -1,6 +1,6 @@
 * First select a Tree to be used for distinguishing the WAF
 
-![](https://lightbulb-framework.github.io/assets/images/burp_selecttree.png) 
+![](https://lightbulb-framework.github.io/assets/images/burp_selectree.png) 
 
 * Then, start the operation
 
