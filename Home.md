@@ -26,6 +26,11 @@ Welcome to the lightbulb-framework wiki!
    * [SFA Learning and GOFA Algorithm Presentation at IEEE Symposium on Security and Privacy 2016](https://github.com/lightbulb-framework/lightbulb-framework/wiki/ieeesp2016)
 ***
 
+***
+* Blogposts & Tutorials
+   * [CENSUS S.A. - An introduction to the LightBulb Framework](https://census.gr/news/2017/11/03/an-introduction-to-the-lightbulb-framework/)
+***
+
 * [Interactive CLIFF CLI](https://github.com/lightbulb-framework/lightbulb-framework/wiki/Cliff):
     * [Library commands](https://github.com/lightbulb-framework/lightbulb-framework/wiki/LibraryCommands)
     * [Core commands (using the Core Modules)](https://github.com/lightbulb-framework/lightbulb-framework/wiki/CoreCommands)
