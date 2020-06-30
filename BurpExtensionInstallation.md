@@ -1,8 +1,18 @@
-If you wish to use the new GUI, you can use the extension for the [Burp Suite](https://portswigger.net/burp/). First you have to setup a working environment with Burp Proxy and Jython
+If you wish to use the new GUI, you can use the extension for the [Burp Suite](https://portswigger.net/burp/). 
+
+First, it is recommended to increase the available memory for Burp using the following command:
+
+`java -jar -Xmx2048M /path/to/burpbinary`
+
+Also, Lightbulb uses the native binary of flex parser. As a result, it is recommended to install flex before using the tool. In Debian system it can be installed with the following command:
+
+`apt install flex`
+
+Then, you have to setup a working environment with Burp Proxy and Jython
 
 1. Download the latest Jython from [here](http://www.jython.org/downloads.html)
-2. Find your local python packages installation folder*
-3. Configure Burp Extender to use these values, as shown below*
+2. Find your local python packages installation folder *
+3. Configure Burp Extender to use these values, as shown below *
 
 <img src="https://lightbulb-framework.github.io/assets/images/burp_jython_python.png" width="300">
 
