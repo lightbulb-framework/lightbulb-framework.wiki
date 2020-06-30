@@ -2,7 +2,7 @@ If you wish to use the new GUI, you can use the extension for the [Burp Suite](h
 
 ## BApp Store
 
-The extension is already available in the BApp Store. 
+The extension is already available in the BApp Store. You can directly install LightBulb by navigating at the Burp Extender tab.
 
 ## Manual Installation
 
