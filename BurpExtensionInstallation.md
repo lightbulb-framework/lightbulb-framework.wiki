@@ -1,5 +1,13 @@
 If you wish to use the new GUI, you can use the extension for the [Burp Suite](https://portswigger.net/burp/). 
 
+## BApp Store
+
+The extension is already available in the BApp Store. 
+
+## Manual Installation
+
+You can also use the following steps to install the latest version of the extension from this repository manually in Burp.
+
 First, it is recommended to increase the available memory for Burp using the following command:
 
 `java -jar -Xmx2048M /path/to/burpbinary`
